@@ -52,4 +52,4 @@ The order I'd learn full-stack web development from scratch in 2027. One free re
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

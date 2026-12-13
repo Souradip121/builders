@@ -50,4 +50,4 @@ Use the same headline, the same 2 samples and one starting price on every profil
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

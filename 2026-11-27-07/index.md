@@ -49,4 +49,4 @@ Write what you did, not just the title: "Ran 4 workshops for 120+ students" beat
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

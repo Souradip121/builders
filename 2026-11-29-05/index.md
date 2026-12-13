@@ -52,4 +52,4 @@ Five company-run contests whose official pages say a good result leads to an int
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

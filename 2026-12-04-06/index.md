@@ -40,4 +40,4 @@ For Indian CS students who want ONE project they can defend in any interview. St
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

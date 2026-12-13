@@ -46,4 +46,4 @@ If you're eligible for Outreachy, think before taking GSoC: a past GSoC internsh
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

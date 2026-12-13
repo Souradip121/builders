@@ -39,4 +39,4 @@ All links above, plus https://sentry.io/pricing/ and https://docs.github.com/en/
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

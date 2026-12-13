@@ -44,4 +44,4 @@ Vercel's terms say a Hobby plan is for personal or non-commercial use only. For 
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

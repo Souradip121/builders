@@ -47,4 +47,4 @@ For Indian 3rd-year CS students choosing what comes after B.Tech. Every number b
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

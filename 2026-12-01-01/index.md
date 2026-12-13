@@ -39,4 +39,4 @@ Keep a one-line log per day: pattern, bug, time taken. That log is your revision
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

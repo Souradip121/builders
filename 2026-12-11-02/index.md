@@ -46,4 +46,4 @@ rri.res.in, jncasr.ac.in, srfp.aitchnu.tech (JNCASR's linked portal), icts.res.i
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

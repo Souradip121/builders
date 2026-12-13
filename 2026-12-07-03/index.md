@@ -33,4 +33,4 @@ Part 3 of JANUARY and MARCH: six more hackathons a student in India can enter, w
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

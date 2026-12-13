@@ -60,4 +60,4 @@ Microlaunch (https://microlaunch.net) is paid (Launch Pro $49) but gives open-so
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

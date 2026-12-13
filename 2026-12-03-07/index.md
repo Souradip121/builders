@@ -43,4 +43,4 @@ Next: code, repos and technical docs (73.3%), prior decisions (44.0%). And 63.2%
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

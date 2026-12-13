@@ -47,4 +47,4 @@ Send in Dec 2026 - Feb 2027, a few personal emails a week. No reply after 7-10 d
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

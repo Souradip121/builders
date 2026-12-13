@@ -49,4 +49,4 @@ Don't send AI-generated PRs you can't explain. Maintainers notice, and it can ge
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

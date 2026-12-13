@@ -53,4 +53,4 @@ A blog post titled "Does Task Framing Change How Claude Code Works? A Preliminar
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

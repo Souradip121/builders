@@ -61,4 +61,4 @@ Keep this for real conversations (recruiters, open-source, freelance), not bulk 
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

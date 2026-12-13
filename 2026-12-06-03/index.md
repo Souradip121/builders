@@ -66,4 +66,4 @@ C-DOT pays **₹50,000 a month** (min 3 months), but only to CS/ECE students of 
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

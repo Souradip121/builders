@@ -42,4 +42,4 @@ TCS CodeVita Season 14 (top 3 share USD 20,000): if you already registered, the 
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

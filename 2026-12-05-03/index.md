@@ -59,4 +59,4 @@ Form a hackathon team (10 Dec); 1st-year girls at AICTE colleges: finish Pragati
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

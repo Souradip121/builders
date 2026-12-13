@@ -51,4 +51,4 @@ For 2nd- and 3rd-year CS students in India. Three weeks, 15 Dec 2026 to 4 Jan 20
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

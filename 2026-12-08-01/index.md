@@ -43,4 +43,4 @@ https://unstop.com/competitions/udgam-2027-national-prototype-showcase-innovatio
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

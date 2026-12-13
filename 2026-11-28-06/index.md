@@ -38,4 +38,4 @@ Pack page → find the partner → "Get access" / "Sign up". Most timed offers s
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

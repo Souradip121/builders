@@ -72,4 +72,4 @@ Or **Shields.io** badges: `logo=` takes **Simple Icons** slugs (https://github.c
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

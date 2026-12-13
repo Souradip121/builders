@@ -40,4 +40,4 @@ For 2nd/3rd-year CS students. One folder a month, December 2026 to April 2027. E
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

@@ -53,4 +53,4 @@ Commonly asked CS-core topics: processes vs threads, deadlocks, paging and virtu
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

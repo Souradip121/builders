@@ -72,4 +72,4 @@ After 31 Dec, end-evaluation (15 Jan 2027) needs at least one more merged PR plu
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

@@ -54,4 +54,4 @@ Get a Gemini API key in Google AI Studio and put it in `.env.local`; add the sam
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

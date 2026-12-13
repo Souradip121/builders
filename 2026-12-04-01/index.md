@@ -60,4 +60,4 @@ Keep a 1-page CV (projects, GitHub, CGPA), a short statement per programme, and 
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

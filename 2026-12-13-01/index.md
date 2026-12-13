@@ -50,4 +50,4 @@ FOSSEE (Free/Libre and Open Source Software for Education) at IIT Bombay runs in
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

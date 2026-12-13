@@ -57,4 +57,4 @@ Not included: Google STEP, Goldman Sachs, Uber STAR, Amazon WoW and D. E. Shaw A
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.

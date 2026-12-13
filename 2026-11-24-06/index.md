@@ -60,4 +60,4 @@ An agent that reads your GitHub issues through an MCP server, drafts a fix plan,
 
 ---
 
-Found this useful? Follow [@souradip.sh](https://www.instagram.com/souradip.sh/) for one builder tool a day.
+Found this useful? Follow [@souradip.ai](https://www.instagram.com/souradip.ai/) for one builder tool a day.
