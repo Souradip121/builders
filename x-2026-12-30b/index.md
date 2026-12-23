@@ -4,7 +4,7 @@ title: "Harvard CS50 AI: the 7-week plan with every link"
 
 # Harvard CS50 AI: the 7-week plan with every link
 
-Course home: https://cs50.harvard.edu/ai/ (free, no sign-up needed to watch)
+Course home: <https://cs50.harvard.edu/ai/> (free, no sign-up needed to watch)
 
 ## Before week 0
 Harvard asks for CS50x, or at least a year of Python. If you're new, do [CS50 Python](https://cs50.harvard.edu/python/) first. It's free too. You're ready when you can write a class, read a file and use a dictionary without looking it up.
@@ -39,7 +39,7 @@ Harvard says 10 to 30 hours a week. If a week takes two, let it.
 edX also sells a verified certificate for $299. That's separate and optional.
 
 ## Read the honesty rules
-Harvard's course has its own rules about AI tools and copied code. Read them before you submit: https://cs50.harvard.edu/ai/honesty/
+Harvard's course has its own rules about AI tools and copied code. Read them before you submit: <https://cs50.harvard.edu/ai/honesty/>
 
 ## Put it on your resume like this
 > Built a neural network that reads traffic signs (Python, TensorFlow). Tested 4 designs and wrote down what changed the accuracy.
@@ -47,7 +47,7 @@ Harvard's course has its own rules about AI tools and copied code. Read them bef
 Use your own numbers.
 
 ## Sources (checked 23 Dec 2026)
-The Harvard pages above, and https://pll.harvard.edu/course/cs50s-introduction-artificial-intelligence-python for the hours. The lectures were recorded in 2020 and 2023, so they won't cover this year's tools. The ideas still hold.
+The Harvard pages above, and <https://pll.harvard.edu/course/cs50s-introduction-artificial-intelligence-python> for the hours. The lectures were recorded in 2020 and 2023, so they won't cover this year's tools. The ideas still hold.
 
 ---
 

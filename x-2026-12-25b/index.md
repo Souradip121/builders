@@ -7,10 +7,10 @@ title: "Google AI Plus free for a year: the claim link and the rules (students i
 **Claim it by 31 December 2026.** After that, the offer ends.
 
 ## The official links
-- Claim page: https://one.google.com/ai-student
-- Google's India blog post: https://blog.google/intl/en-in/products/start-the-academic-year-with-one-year-of-gemini-on-us/
-- The full terms: https://one.google.com/offer/studentoffer8
-- Google's help page: https://support.google.com/googleone/answer/17422238
+- Claim page: <https://one.google.com/ai-student>
+- Google's India blog post: <https://blog.google/intl/en-in/products/start-the-academic-year-with-one-year-of-gemini-on-us/>
+- The full terms: <https://one.google.com/offer/studentoffer8>
+- Google's help page: <https://support.google.com/googleone/answer/17422238>
 
 Don't use links from random groups. Never give anyone your Google password or a code from your phone.
 
@@ -46,7 +46,7 @@ After 12 months it **charges you the monthly price on its own** until you cancel
 - Ask Gemini to question you on your own resume.
 
 ## Sources (checked 23 Dec 2026)
-The four Google links above, and the plan prices at https://one.google.com/intl/en_in/about/google-ai-plans/. I couldn't open the claim page without signing in, so follow what you see on screen.
+The four Google links above, and the plan prices at <https://one.google.com/intl/en_in/about/google-ai-plans/>. I couldn't open the claim page without signing in, so follow what you see on screen.
 
 ---
 

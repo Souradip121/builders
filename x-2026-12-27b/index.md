@@ -7,12 +7,12 @@ title: "BARC training school 2027 (OCES/DGFS): who, pay, exam, dates and links"
 **Last date: 12 January 2027.** The notice says all dates are tentative, so keep checking the site.
 
 ## Official links
-- Portal: https://www.barcocesexam.in
-- The notice (PDF): https://www.barc.gov.in/careers/vacancy30.pdf
-- Engineering FAQ: https://www.barcocesexam.in/engineering/faq.html
-- Eligibility: https://www.barcocesexam.in/engineering/oces-dgfs-eligibility.html
-- How to apply: https://www.barcocesexam.in/engineering/oces-dgfs-how-to-apply.html
-- Dates: https://www.barcocesexam.in/engineering/important-dates.html
+- Portal: <https://www.barcocesexam.in>
+- The notice (PDF): <https://www.barc.gov.in/careers/vacancy30.pdf>
+- Engineering FAQ: <https://www.barcocesexam.in/engineering/faq.html>
+- Eligibility: <https://www.barcocesexam.in/engineering/oces-dgfs-eligibility.html>
+- How to apply: <https://www.barcocesexam.in/engineering/oces-dgfs-how-to-apply.html>
+- Dates: <https://www.barcocesexam.in/engineering/important-dates.html>
 
 ## Two routes
 - **OCES:** one year at the training school, then you join as a Scientific Officer.

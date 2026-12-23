@@ -45,9 +45,9 @@ A fixed set of questions with known good answers, run after every change.
 Pick one concept a day. Explain it in 30 seconds without the word itself. Then answer the follow-up.
 
 ## Read more (official docs)
-- Tokens, context and tool use: https://platform.claude.com/docs/en/home
-- Embeddings: https://ai.google.dev/gemini-api/docs/embeddings
-- Prompting and evals: https://developers.openai.com/api/docs
+- Tokens, context and tool use: <https://platform.claude.com/docs/en/home>
+- Embeddings: <https://ai.google.dev/gemini-api/docs/embeddings>
+- Prompting and evals: <https://developers.openai.com/api/docs>
 
 Links checked 24 Dec 2026. The questions are my own list of common ones, not from any one company.
 
